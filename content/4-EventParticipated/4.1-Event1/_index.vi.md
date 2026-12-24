@@ -98,4 +98,4 @@ Tham gia meetup **“First Cloud AI Journey”** là một trải nghiệm đán
 - Em xin cảm ơn các anh speaker và ban tổ chức đã tạo ra sân chơi công nghệ cho cộng đồng và sinh viên.
 
 #### Một số hình ảnh khi tham gia sự kiện
-*Thêm ảnh sự kiện tại đây*
+![First Cloud AI Journey Meetup](/images/4-EventParticipated/4.1-Event1/24_10_26.jpg)

@@ -62,4 +62,4 @@ pre: " <b> 4.3. </b> "
 - [Add your own moment from the event]
 
 #### Some event photos
-*Add your event photos here*
+![Cloud Mastery x FCAJ: CloudOps](/images/4-EventParticipated/4.3-Event3/12_12_26.jpg)
