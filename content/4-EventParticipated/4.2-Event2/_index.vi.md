@@ -1,125 +1,78 @@
 ---
-title: "Event 2"
-date: 2024-01-01
-weight: 1
+title: "Sự kiện 2"
+date: 2026-11-14
+weight: 2
 chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
+# Bài thu hoạch: “AI in Enterprise”
 
-# Bài thu hoạch “GenAI-powered App-DB Modernization workshop”
+**Thời gian:** 9:00, ngày 14/11/2026
+**Địa điểm:** Lầu 26, Bitexco Financial Tower
 
-### Mục Đích Của Sự Kiện
+### Mục đích của sự kiện
 
-- Chia sẻ best practices trong thiết kế ứng dụng hiện đại
-- Giới thiệu phương pháp DDD và event-driven architecture
-- Hướng dẫn lựa chọn compute services phù hợp
-- Giới thiệu công cụ AI hỗ trợ development lifecycle
+- Làm rõ sự khác biệt giữa AI trong doanh nghiệp và AI trong học thuật
+- Trao đổi về những yêu cầu bảo mật khi doanh nghiệp dùng AI
+- Cho thấy vai trò của cloud trong các ứng dụng AI
+- Khuyến khích sử dụng AI một cách hợp lý
+- Hướng dẫn xây dựng và cấu hình agent với AgentCore
 
-### Danh Sách Diễn Giả
+### Danh sách diễn giả
 
-- **Jignesh Shah** - Director, Open Source Databases
-- **Erica Liu** - Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** - Assc. Specialist SA, Serverless Amazon Web Services
+- **Anh Khang**
+- **Anh Hiếu**
+- **Anh Bảo**
 
-### Nội Dung Nổi Bật
+### Nội dung nổi bật
 
-#### Đưa ra các ảnh hưởng tiêu cực của kiến trúc ứng dụng cũ
+#### AgentCore ở quy mô doanh nghiệp
 
-- Thời gian release sản phẩm lâu → Mất doanh thu/bỏ lỡ cơ hội
-- Hoạt động kém hiệu quả → Mất năng suất, tốn kém chi phí
-- Không tuân thủ các quy định về bảo mật → Mất an ninh, uy tín
+- Cách các tổ chức lớn dùng Amazon Bedrock AgentCore để giải quyết bài toán của mình
+- Các bước thiết lập một agent
+- Cách quan sát và debug kết quả đầu ra của agent
+- Sơ đồ tổng quan AgentCore, gồm luồng inbound và outbound
 
-#### Chuyển đổi sang kiến trúc ứng dụng mới - Microservice Architecture
+#### Các khả năng chính
 
-Chuyển đổi thành hệ thống modular – từng chức năng là một **dịch vụ độc lập** giao tiếp với nhau qua **sự kiện** với 3 trụ cột cốt lõi:
+- Bộ nhớ (Agent Memory) và khả năng quan sát (Observability)
+- Kiểm soát phân quyền qua AgentCore Gateway
+- Thách thức hiện tại của bộ nhớ agent: mở rộng lưu trữ, làm mới thông tin, độ phức tạp khi tích hợp, quyền riêng tư và bảo mật, độ chính xác khi truy xuất, khả năng quan sát
+- Quy trình Human-in-the-loop: yêu cầu, đề xuất và cổng phê duyệt
 
-- **Queue Management**: Xử lý tác vụ bất đồng bộ
-- **Caching Strategy:** Tối ưu performance
-- **Message Handling:** Giao tiếp linh hoạt giữa services
+#### Công cụ được giới thiệu
 
-#### Domain-Driven Design (DDD)
+- **Strands:** điều phối agent một cách có kiểm soát
+- **Langfuse:** công cụ quan sát, theo dõi luồng xử lý và các lần gọi tool của agent
 
-- **Phương pháp 4 bước**: Xác định domain events → sắp xếp timeline → identify actors → xác định bounded contexts
-- **Case study bookstore**: Minh họa cách áp dụng DDD thực tế
-- **Context mapping**: 7 patterns tích hợp bounded contexts
+### Những gì học được
 
-#### Event-Driven Architecture
+#### AI trong doanh nghiệp
 
-- **3 patterns tích hợp**: Publish/Subscribe, Point-to-point, Streaming
-- **Lợi ích**: Loose coupling, scalability, resilience
-- **So sánh sync vs async**: Hiểu rõ trade-offs (sự đánh đổi)
+- Mô hình chỉ là một phần. Triển khai thực tế còn cần độ tin cậy, kiểm soát chi phí, bảo mật, khả năng mở rộng, data pipeline và giám sát.
+- Em hiểu rõ hơn những loại bài toán mà AI doanh nghiệp được thiết kế để giải quyết.
 
-#### Compute Evolution
+#### Tư duy thiết kế và bảo mật
 
-- **Shared Responsibility Model**: Từ EC2 → ECS → Fargate → Lambda
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value
-- **Functions vs Containers**: Criteria lựa chọn phù hợp
+- Dữ liệu huấn luyện phải được tách riêng khỏi dữ liệu cá nhân của người dùng, như email và địa chỉ thanh toán.
+- Cần ngăn các yêu cầu độc hại hoặc khai thác trước khi chúng tác động đến AI.
+- Bộ nhớ của agent phải được quản lý cẩn thận và thiết kế dư khả năng mở rộng để tránh nghẽn.
 
-#### Amazon Q Developer
+### Trải nghiệm trong sự kiện
 
-- **SDLC automation**: Từ planning đến maintenance
-- **Code transformation**: Java upgrade, .NET modernization
-- **AWS Transform agents**: VMware, Mainframe, .NET migration
+Workshop **“AI in Enterprise”** khơi dậy trong em sự hứng thú với lĩnh vực này và tạo động lực để thử tự huấn luyện một AI chạy cục bộ.
 
-### Những Gì Học Được
+#### Học hỏi từ các diễn giả và founder
+- Em hình dung rõ hơn về AI và cách nó vận hành bên trong.
+- Sự nhiệt huyết của các diễn giả truyền cảm hứng cho em.
 
-#### Tư Duy Thiết Kế
-
-- **Business-first approach**: Luôn bắt đầu từ business domain, không phải technology
-- **Ubiquitous language**: Importance của common vocabulary giữa business và tech teams
-- **Bounded contexts**: Cách identify và manage complexity trong large systems
-
-#### Kiến Trúc Kỹ Thuật
-
-- **Event storming technique**: Phương pháp thực tế để mô hình hóa quy trình kinh doanh
-- Sử dụng **Event-driven communication** thay vì synchronous calls
-- **Integration patterns**: Hiểu khi nào dùng sync, async, pub/sub, streaming
-- **Compute spectrum**: Criteria chọn từ VM → containers → serverless
-
-#### Chiến Lược Hiện Đại Hóa
-
-- **Phased approach**: Không rush, phải có roadmap rõ ràng
-- **7Rs framework**: Nhiều con đường khác nhau tùy thuộc vào đặc điểm của mỗi ứng dụng
-- **ROI measurement**: Cost reduction + business agility
-
-### Ứng Dụng Vào Công Việc
-
-- **Áp dụng DDD** cho project hiện tại: Event storming sessions với business team
-- **Refactor microservices**: Sử dụng bounded contexts để identify service boundaries
-- **Implement event-driven patterns**: Thay thế một số sync calls bằng async messaging
-- **Serverless adoption**: Pilot AWS Lambda cho một số use cases phù hợp
-- **Try Amazon Q Developer**: Integrate vào development workflow để boost productivity
-
-### Trải nghiệm trong event
-
-Tham gia workshop **“GenAI-powered App-DB Modernization”** là một trải nghiệm rất bổ ích, giúp tôi có cái nhìn toàn diện về cách hiện đại hóa ứng dụng và cơ sở dữ liệu bằng các phương pháp và công cụ hiện đại. Một số trải nghiệm nổi bật:
-
-#### Học hỏi từ các diễn giả có chuyên môn cao
-- Các diễn giả đến từ AWS và các tổ chức công nghệ lớn đã chia sẻ **best practices** trong thiết kế ứng dụng hiện đại.
-- Qua các case study thực tế, tôi hiểu rõ hơn cách áp dụng **Domain-Driven Design (DDD)** và **Event-Driven Architecture** vào các project lớn.
-
-#### Trải nghiệm kỹ thuật thực tế
-- Tham gia các phiên trình bày về **event storming** giúp tôi hình dung cách **mô hình hóa quy trình kinh doanh** thành các domain events.
-- Học cách **phân tách microservices** và xác định **bounded contexts** để quản lý sự phức tạp của hệ thống lớn.
-- Hiểu rõ trade-offs giữa **synchronous và asynchronous communication** cũng như các pattern tích hợp như **pub/sub, point-to-point, streaming**.
-
-#### Ứng dụng công cụ hiện đại
-- Trực tiếp tìm hiểu về **Amazon Q Developer**, công cụ AI hỗ trợ SDLC từ lập kế hoạch đến maintenance.
-- Học cách **tự động hóa code transformation** và pilot serverless với **AWS Lambda**, từ đó nâng cao năng suất phát triển.
+#### Mini-game
+- Em đã tham gia các mini-game trong chương trình.
 
 #### Kết nối và trao đổi
-- Workshop tạo cơ hội trao đổi trực tiếp với các chuyên gia, đồng nghiệp và team business, giúp **nâng cao ngôn ngữ chung (ubiquitous language)** giữa business và tech.
-- Qua các ví dụ thực tế, tôi nhận ra tầm quan trọng của **business-first approach**, luôn bắt đầu từ nhu cầu kinh doanh thay vì chỉ tập trung vào công nghệ.
-
-#### Bài học rút ra
-- Việc áp dụng DDD và event-driven patterns giúp giảm **coupling**, tăng **scalability** và **resilience** cho hệ thống.
-- Chiến lược hiện đại hóa cần **phased approach** và đo lường **ROI**, không nên vội vàng chuyển đổi toàn bộ hệ thống.
-- Các công cụ AI như Amazon Q Developer có thể **boost productivity** nếu được tích hợp vào workflow phát triển hiện tại.
+- Em được trò chuyện trực tiếp với các anh chị đi trước về ngành và kinh nghiệm của họ.
+- Em làm quen và có thêm nhiều bạn mới.
 
 #### Một số hình ảnh khi tham gia sự kiện
-* Thêm các hình ảnh của các bạn tại đây
-> Tổng thể, sự kiện không chỉ cung cấp kiến thức kỹ thuật mà còn giúp tôi thay đổi cách tư duy về thiết kế ứng dụng, hiện đại hóa hệ thống và phối hợp hiệu quả hơn giữa các team.
+*Thêm ảnh sự kiện tại đây*
