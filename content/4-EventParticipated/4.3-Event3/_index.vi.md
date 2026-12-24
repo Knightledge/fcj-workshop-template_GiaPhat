@@ -62,4 +62,4 @@ pre: " <b> 4.3. </b> "
 - [Thêm khoảnh khắc của riêng bạn]
 
 #### Một số hình ảnh khi tham gia sự kiện
-![Cloud Mastery x FCAJ: CloudOps](/images/4-EventParticipated/4.3-Event3/12_12_26.jpg)
+![Cloud Mastery x FCAJ: CloudOps](/fcj-workshop-template_GiaPhat/images/4-EventParticipated/4.3-Event3/12_12_26.jpg)

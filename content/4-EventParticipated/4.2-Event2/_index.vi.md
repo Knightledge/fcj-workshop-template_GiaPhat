@@ -75,4 +75,4 @@ Workshop **“AI in Enterprise”** khơi dậy trong em sự hứng thú với 
 - Em làm quen và có thêm nhiều bạn mới.
 
 #### Một số hình ảnh khi tham gia sự kiện
-![AI in Enterprise](/images/4-EventParticipated/4.2-Event2/14_11_26.jpg)
+![AI in Enterprise](/fcj-workshop-template_GiaPhat/images/4-EventParticipated/4.2-Event2/14_11_26.jpg)

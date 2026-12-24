@@ -75,4 +75,4 @@ The **“AI in Enterprise”** workshop sparked my interest in this field and mo
 - I met many people and made new friends.
 
 #### Some event photos
-![AI in Enterprise](/images/4-EventParticipated/4.2-Event2/14_11_26.jpg)
+![AI in Enterprise](/fcj-workshop-template_GiaPhat/images/4-EventParticipated/4.2-Event2/14_11_26.jpg)

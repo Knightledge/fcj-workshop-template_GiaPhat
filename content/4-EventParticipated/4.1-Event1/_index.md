@@ -98,4 +98,4 @@ Attending the **“First Cloud AI Journey”** meetup was a memorable experience
 - I am grateful to the speakers and organizers for creating a space for the community and students.
 
 #### Some event photos
-![First Cloud AI Journey Meetup](/images/4-EventParticipated/4.1-Event1/24_10_26.jpg)
+![First Cloud AI Journey Meetup](/fcj-workshop-template_GiaPhat/images/4-EventParticipated/4.1-Event1/24_10_26.jpg)
