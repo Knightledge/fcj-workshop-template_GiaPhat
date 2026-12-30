@@ -1,6 +1,6 @@
 ---
 title: "Worklog"
-date: 2026-10-12
+date: 2026-10-16
 weight: 1
 chapter: false
 pre: " <b> 1. </b> "
@@ -8,27 +8,11 @@ pre: " <b> 1. </b> "
 
 # Internship Overview
 
-Internship period: **October 12, 2026 – December 30, 2026** (12 weeks, Monday–Friday).
+Internship period: **October 16, 2026 – December 30, 2026** (12 weeks).
 
 During my internship in the First Cloud AI Journey (FCAJ) program at AWS, I participated in AWS learning activities and supported the research and development of the **Fabric Advisor – An AI-Powered Fabric Recommendation and Clothing Pattern Advisor for Vietnamese Users** project.
 
 The worklog below records a full weekly schedule (Monday to Friday). The first four weeks focus on learning AWS fundamentals and core services. The remaining weeks focus on researching, building, and deploying the Fabric Advisor project.
-
-**Weeks 1–4 (Learning AWS and its services):**
-- Week 1: FCJ onboarding, cloud computing fundamentals, AWS global infrastructure, and IAM basics.
-- Week 2: Core compute and storage services — Amazon EC2 and Amazon S3 (hands-on practice).
-- Week 3: AWS networking fundamentals — Amazon VPC, subnets, routing, and security controls.
-- Week 4: Cost management, monitoring, and supporting services — AWS Budgets/Cost Explorer, CloudFront, and database options overview.
-
-**Weeks 5–12 (Researching and developing the project):**
-- Week 5: Reviewed the Fabric Advisor codebase and system architecture (Java 21 Maven CLI backend, SQLite, Node.js server).
-- Week 6: Researched the front-end structure and ran the Fabric Advisor UI locally (HTML/CSS/JS + Node.js).
-- Week 7: Researched the backend processing flow and the AI intent-extraction module.
-- Week 8: Developed and refined the front-end UI.
-- Week 9: Integrated and tested the front end with the backend API end to end.
-- Week 10: Researched an AWS deployment plan for the front end (S3 static hosting, CloudFront).
-- Week 11: Prepared the deployment package and finalized project features and documentation.
-- Week 12: Final end-to-end testing, deployment verification, and internship report completion.
 
 ## Weekly Worklog
 
