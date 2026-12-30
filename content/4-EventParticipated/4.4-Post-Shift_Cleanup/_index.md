@@ -8,7 +8,7 @@ pre: " <b> 4.4. </b> "
 
 # Summary Report: "Post-Shift Office Cleanup"
 
-**Dates:** October 16, 2026 and November 23, 2026  
+**Dates:** October 16, 2026 and October 23, 2026  
 **Location:** FCAJ office, Bitexco Financial Tower, Ho Chi Minh City
 
 ### Activity Objectives
@@ -19,7 +19,7 @@ pre: " <b> 4.4. </b> "
 ### Activities
 
 - Helped a senior clean up the office on **October 16, 2026**
-- Helped again on **November 23, 2026** to prepare the office for the next event
+- Helped again on **October 23, 2026** to prepare the office for the next event
 - Collected and organized materials and leftover items used during the event
 - Rearranged tables, chairs, and shared areas and handled general cleanup tasks
 
@@ -34,5 +34,5 @@ pre: " <b> 4.4. </b> "
 **October 16, 2026**
 ![Office cleanup on October 16, 2026](16_10_26.jpg)
 
-**November 23, 2026**
-![Office cleanup on November 23, 2026](23_11_26.jpg)
+**October 23, 2026**
+![Office cleanup on October 23, 2026](23_10_26.jpg)
