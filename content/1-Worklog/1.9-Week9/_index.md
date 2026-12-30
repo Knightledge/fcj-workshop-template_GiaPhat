@@ -1,19 +1,27 @@
 ---
 title: "Week 9 Worklog"
-date: 2026-12-08
+date: 2026-12-07
 weight: 9
 chapter: false
 pre: " <b> 1.9. </b> "
 ---
 
 ## Week 9 Objectives
-Research AWS deployment details for delivering the Fabric Advisor web front end.
+
+Integrate and test the front end with the backend API flow end to end.
 
 ## Tasks to be carried out this week
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 |---|---|---|---|---|
-| Tuesday, 08/12/2026 | Researched how to deploy and serve the Fabric Advisor front-end website on AWS (S3 hosting and CloudFront basics) and noted the configuration needed for a public web front end. | 08/12/2026 | 08/12/2026 | [Amazon S3 static website hosting](https://docs.aws.amazon.com/AmazonS3/latest/userguide/WebsiteHosting.html), [Amazon CloudFront documentation](https://docs.aws.amazon.com/cloudfront/) |
+| Monday, 07/12/2026 | Reviewed the API contract between app.js, server.js, and the Java CLI backend. | 07/12/2026 | 07/12/2026 | Fabric Advisor repository |
+| Tuesday, 08/12/2026 | Tested end-to-end requests from the UI through server.js to the backend and back. | 08/12/2026 | 08/12/2026 | [developer.mozilla.org/en-US/docs/Web/API/Fetch_API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API) |
+| Wednesday, 09/12/2026 | Debugged and fixed integration issues (request/response format, error handling, and data mapping). | 09/12/2026 | 09/12/2026 | [nodejs.org/docs/latest/api](https://nodejs.org/docs/latest/api/) |
+| Thursday, 10/12/2026 | Validated displayed fields against the backend JSON output to ensure correctness. | 10/12/2026 | 10/12/2026 | Browser DevTools |
+| Friday, 11/12/2026 | Re-tested with multiple sample queries and documented remaining integration gaps. | 11/12/2026 | 11/12/2026 | Team notes |
 
 ## Week 9 Achievements
-Gained a clearer understanding of the AWS services and basic configuration involved in deploying the Fabric Advisor web front end.
+
+- Confirmed the end-to-end flow works from UI to backend and back.
+- Fixed integration issues in request/response handling.
+- Improved reliability of the displayed recommendation results.

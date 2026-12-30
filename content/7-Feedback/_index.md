@@ -1,72 +1,62 @@
 ---
 title: "Sharing and Feedback"
-date: 2026-12-24
+date: 2026-12-30
 weight: 7
 chapter: false
 pre: " <b> 7. </b> "
 ---
 
-As my internship with the First Cloud AI Journey program comes to an end, I would like to reflect on the experiences, challenges, and lessons that have shaped my development over the past three months. This feedback represents my personal perspective and sincere appreciation for the opportunities I received throughout the program.
+As my internship with the First Cloud AI Journey program comes to an end, I would like to reflect on the experiences, challenges, and lessons that shaped my growth over the past few months. This feedback is my personal perspective and a sincere thank-you for the opportunities I received.
 
 ### Overall Evaluation
 
 **1. Working Environment**
 
-Having the opportunity to work directly at the AWS office was one of the most memorable experiences of my internship. As a university student, being exposed to a professional technology environment helped me understand the difference between learning technical concepts in the classroom and approaching them in a practical working context.
+Working at the AWS office was one of the most memorable parts of the internship. As a student, being in a professional technology environment helped me see the difference between learning concepts in class and applying them in real work.
 
-The experience encouraged me to become more independent, disciplined, and responsible for my work. What I appreciated most was the opportunity to explore unfamiliar technologies and gradually develop the confidence to overcome challenges.
+This experience pushed me to be more independent, disciplined, and responsible. What I valued most was the chance to explore unfamiliar technologies and gradually build confidence in handling them.
 
-Looking back, I believe this environment contributed not only to my technical development but also to a positive change in my attitude toward learning and professional growth.
+Overall, the environment supported not only my technical growth but also a more positive and mature attitude toward learning and work.
 
 **2. Support from Mentor / Team Admin**
 
-I sincerely appreciate the guidance and support I received throughout the internship, particularly during the initial stage when many Cloud and AI concepts were still unfamiliar to me.
+I appreciate the guidance and support I received throughout the internship, especially early on when many Cloud and AI topics were still new to me.
 
-Although I did not work directly with my mentor every day, the initial guidance and timely responses whenever I encountered difficulties helped me establish a clearer direction for my work.
+Even though I did not work directly with mentors every day, the initial direction and timely responses when I ran into difficulties helped me stay on track.
 
-This experience also taught me the importance of independent learning. Instead of expecting immediate answers to every problem, I gradually learned to conduct research, analyze difficulties, and ask more meaningful questions.
-
-I believe having additional mentor discussions at important project milestones would make this experience even more valuable for future interns.
+It also taught me to rely more on my own learning: researching problems, trying to understand them first, and then asking clearer, more focused questions. A few scheduled check-ins at key project milestones could make the experience even better for future interns.
 
 **3. Relevance of Work to Academic Major**
 
-The internship was closely related to my academic background in Information Technology and my Computing studies at FPT Greenwich.
+The internship aligned well with my Information Technology background and my Computing studies at FPT Greenwich.
 
-Through FabricAdvisor AI, I had the opportunity to connect my academic knowledge of programming, databases, software development, and problem-solving with practical applications of Cloud and artificial intelligence.
+Through the **Fabric Advisor** project, I connected what I learned about programming, databases, software development, and problem-solving with practical Cloud and AI topics. Reviewing the Java 21/Maven backend and SQLite data layer, understanding the Vietnamese intent-to-recommendation flow, and researching a web front end (HTML/CSS/JavaScript with a Node.js server) plus AWS deployment options (S3/CloudFront) showed me how separate technical pieces come together in a real system.
 
-Exploring Java backend development, SQLite data integration, Vietnamese intent extraction, and fabric recommendation logic helped me understand how individual technical components can work together to address a real-world problem.
-
-The internship has also given me a clearer understanding of the areas in which I would like to continue developing my knowledge, particularly backend development, Cloud computing, and AI applications.
+This helped me clarify the areas I want to keep developing, especially backend development, Cloud computing, and AI applications.
 
 **4. Learning & Skill Development Opportunities**
 
-Throughout the three-month internship, I gained valuable opportunities to develop both technical knowledge and professional skills.
+Over the internship, I gained both technical knowledge and practical working skills.
 
-Beyond understanding AWS and AI technologies, I learned more about backend integration, structured data processing, recommendation workflows, and the importance of grounding AI-generated recommendations in available data and user requirements.
+Beyond AWS and AI basics, I learned more about backend integration, structured data handling, recommendation workflows, and the importance of grounding AI outputs in real data and user needs. Working on documentation, maintaining a bilingual Hugo/GitHub report, and writing technical content also improved how I organize and explain technical information.
 
-Preparing technical documentation, maintaining the bilingual internship report through Hugo and GitHub Codespaces, and sharing knowledge through blog articles also improved my ability to organize and communicate technical information.
-
-However, the most meaningful development was in the way I approached my work. I became more patient when facing difficulties, more willing to learn independently, and more responsible for the quality of my contributions.
+The biggest change, though, was in how I work: I became more patient with problems, more proactive about learning on my own, and more mindful of the quality of my contributions.
 
 **5. Company Culture & Team Spirit**
 
-Working alongside my teammates was an important and meaningful part of my internship experience.
+Working with my teammates was a meaningful part of the internship.
 
-FabricAdvisor AI was a project developed by a team of five members. Throughout the development process, I learned that the success of a project depends not only on individual technical abilities but also on communication, coordination, and respect for each person's contribution.
+Fabric Advisor was developed by a team of five. Through this, I saw that a project’s success depends not only on individual technical ability but also on communication, coordination, and respect for each person’s role.
 
-Seeing our efforts come together in a completed system gave me a genuine sense of accomplishment. It also reminded me that every member's work, regardless of their specific responsibilities, contributes to the overall success of the team.
-
-I am grateful for the opportunity to learn alongside my teammates and mentors, and I will carry the lessons from this experience into my future projects.
+Seeing our work come together into a working system gave me a real sense of accomplishment and reminded me that every contribution matters. I’m grateful for the chance to learn alongside my teammates and mentors.
 
 **6. Internship Policies / Benefits**
 
-Although the internship did not include a financial allowance, I still consider the experience valuable because of the opportunities it provided for professional and personal development.
+Although the internship did not include a financial allowance, I still found it worthwhile for the learning and experience it provided.
 
-Being able to experience the AWS working environment, explore Cloud and AI technologies, participate in technical events, and contribute to a practical team project gave me a perspective that extended beyond my university studies.
+Access to the AWS working environment, exposure to Cloud and AI technologies, technical events, and a practical team project offered value beyond what I usually get in class.
 
-I believe a clearer learning roadmap, regular progress feedback, and additional hands-on technical activities would further improve the benefits available to future interns.
-
-For me, the knowledge, experience, and motivation I gained are meaningful outcomes that I will continue to benefit from beyond the internship.
+A clearer learning roadmap, regular progress feedback, and a few more hands-on technical sessions could make the program even more beneficial for future interns. For me, the knowledge, experience, and motivation I gained are lasting outcomes.
 
 ---
 
@@ -74,33 +64,27 @@ For me, the knowledge, experience, and motivation I gained are meaningful outcom
 
 **What did you find most satisfying during your internship?**
 
-The most satisfying moment was seeing our FabricAdvisor AI project successfully completed.
+The most satisfying part was seeing our Fabric Advisor project come together.
 
-At the beginning of the internship, many Cloud and AI concepts were unfamiliar to me. Over time, through research, practical learning, and collaboration with my teammates, I gradually developed a better understanding of how these technologies could be applied to a meaningful product.
+At the start, many Cloud and AI concepts were unfamiliar. Over time, through research, hands-on learning, and teamwork, I began to understand how these technologies could support a useful product. Seeing the system take Vietnamese user needs and return suitable fabric recommendations made the effort feel worthwhile.
 
-Seeing the completed system receive Vietnamese user requirements and return suitable fabric recommendations made the effort we had invested in the project feel worthwhile.
-
-More importantly, this experience allowed me to recognize my own progress. I am proud not only of what our team accomplished but also of how much I have grown in the way I learn, work, and approach challenges.
+More importantly, I could see my own progress — in how I learn, work, and handle challenges.
 
 **What do you think the company should improve for future interns?**
 
-I believe future interns would benefit from more structured learning milestones and regular opportunities to discuss their progress with mentors.
+Future interns would benefit from clearer learning milestones and regular progress check-ins with mentors.
 
-Having brief discussions at important project stages would help interns identify difficulties earlier, understand their responsibilities more clearly, and receive feedback before problems become more complicated.
+Short discussions at key project stages would help interns spot issues earlier, understand expectations, and get feedback before problems grow. I would also encourage teams to keep simple technical notes during development (component responsibilities, integration decisions, and lessons learned).
 
-I would also encourage teams to maintain technical documentation throughout project development, including component responsibilities, integration decisions, and lessons learned.
-
-These improvements could help future interns gain a deeper understanding of their work while maintaining the independence and initiative that make practical learning meaningful.
+These changes would add structure while still keeping the independence that makes the program valuable.
 
 **If recommending to a friend, would you suggest they intern here? Why or why not?**
 
-Yes, I would recommend the First Cloud AI Journey program to friends who are interested in Cloud computing, artificial intelligence, and software development.
+Yes, I would recommend the First Cloud AI Journey program to friends interested in Cloud, AI, and software development.
 
-I believe the program offers students a valuable opportunity to step beyond academic learning, explore practical technologies, experience a professional working environment, and discover their own strengths and areas for improvement.
+It offers a good chance to go beyond classroom learning, work with practical technologies, experience a professional environment, and learn more about your own strengths and gaps.
 
-However, I would also explain that the value of the internship depends greatly on personal initiative. Students should be prepared to learn independently, remain patient when facing unfamiliar challenges, and take responsibility for their own development.
-
-For those who approach the program with curiosity and a genuine willingness to learn, I believe it can become a meaningful foundation for their future careers.
+I would also be honest that the internship rewards initiative: you need to be ready to learn independently, stay patient with unfamiliar problems, and take ownership of your growth.
 
 ---
 
@@ -108,35 +92,23 @@ For those who approach the program with curiosity and a genuine willingness to l
 
 **Do you have any suggestions to improve the internship experience?**
 
-Based on my experience, I would respectfully suggest the following improvements:
-
-- Continue providing hands-on Cloud learning opportunities and practical project assignments that connect technical knowledge with real problems.
-- Maintain regular mentor feedback at important project milestones.
-- Encourage teams to document technical decisions, responsibilities, integration challenges, and lessons learned throughout development.
-- Continue organizing community events, workshops, and technical knowledge-sharing sessions.
-- Provide opportunities for interns to present their project progress and exchange experiences with other teams.
-- Organize a final project reflection and knowledge-sharing session to help interns recognize their progress and identify areas for further development.
-
-I believe these improvements would help future interns make the most of their time in the program while preserving its emphasis on initiative and practical learning.
+- Continue offering hands-on Cloud learning and practical projects tied to real problems.
+- Keep regular mentor feedback at important project milestones.
+- Encourage teams to document technical decisions, responsibilities, integration issues, and lessons learned.
+- Continue community events, workshops, and technical sharing sessions.
+- Give interns chances to present progress and exchange experiences with other teams.
+- Hold a final reflection/sharing session so interns can review their growth and next steps.
 
 **Would you like to continue this program in the future?**
 
-Yes. If suitable opportunities become available, I would be happy to continue participating in FCAJ community activities, technical workshops, and knowledge-sharing sessions.
+Yes. If there are suitable opportunities, I would be glad to continue joining FCAJ community activities, technical workshops, and knowledge-sharing sessions.
 
-Although my internship is coming to an end, I do not consider this the end of my learning journey.
-
-The experiences I gained have given me a stronger motivation to continue developing my knowledge of backend development, Cloud computing, and AI applications. I hope to apply these lessons to future projects and, when possible, share my experiences with other students who are beginning their own technology journeys.
+This internship feels like a starting point rather than an ending. It gave me stronger motivation to keep building my skills in backend development, Cloud computing, and AI applications, and to apply those lessons in future projects.
 
 **Any other comments (free sharing):**
 
-Looking back on the past three months, what I value most is not simply the technical knowledge I gained or the successful completion of FabricAdvisor AI, but the change in the way I approach my work and my own development.
+Looking back on these months, what I value most is not only the technical knowledge or finishing Fabric Advisor, but the change in how I approach work and learning.
 
-When I first began this internship, there were many concepts that I did not fully understand and challenges that I did not immediately know how to solve. Gradually, I learned to approach problems step by step, ask better questions, accept feedback, and take greater responsibility for my contributions.
+I started with many unfamiliar concepts and no immediate answers. Step by step, I learned to break problems down, ask better questions, accept feedback, and take more responsibility for my work.
 
-There were limitations and areas that could be improved, but they do not diminish the value of the experience. Instead, they have helped me develop a more realistic understanding of professional work and the importance of continuous learning.
-
-I will miss the opportunity to learn alongside my teammates and mentors, and I sincerely thank FCAJ Vietnam, everyone who supported me throughout the program, and the Enterprise Relations team at FPT Greenwich for making this experience possible.
-
-I am grateful to have been part of this internship. I leave the program with a genuine sense of accomplishment, meaningful lessons, and a clear motivation to continue improving myself.
-
-This internship is not only a milestone in my university journey, but also an important beginning for the professional I hope to become.
+There were limits and things to improve, but that is part of what made the experience real and useful. I’m grateful to FCAJ Vietnam, the mentors and teammates who supported me, and the Enterprise Relations team at FPT Greenwich for making this opportunity possible. I’m leaving with a sense of accomplishment, meaningful lessons, and clear motivation to keep improving.

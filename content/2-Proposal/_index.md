@@ -6,7 +6,7 @@ chapter: false
 pre: "<b> 2. </b>"
 ---
 
-# FabricAdvisor AI – An AI-Powered Fabric Recommendation and Clothing Pattern Advisor for Vietnamese Users
+# Fabric Advisor AI – An AI-Powered Fabric Recommendation and Clothing Pattern Advisor for Vietnamese Users
 
 ## 1. Executive Summary
 

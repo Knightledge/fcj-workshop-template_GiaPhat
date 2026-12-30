@@ -1,41 +1,41 @@
 ---
 title: "Self-Assessment"
-date: 2026-12-24
+date: 2026-12-30
 weight: 6
 chapter: false
 pre: " <b> 6. </b> "
 ---
 
-During my internship at **Amazon Web Services (AWS)** from **October 3, 2026, to December 31, 2026**, I had the opportunity to develop my professional knowledge, improve my technical skills, and gain practical experience in a real-world working environment.
+During my internship in the **First Cloud AI Journey (FCAJ)** program at **Amazon Web Services (AWS)** from **October 16, 2026** to **December 30, 2026**, I had the chance to build practical skills, deepen my technical knowledge, and experience a professional working environment.
 
-Throughout this period, I participated in learning activities, technical workshops, and project-related tasks involving AWS Cloud and Artificial Intelligence. These experiences helped me gain a better understanding of modern technologies, improve my ability to work independently and collaboratively, and become more familiar with professional working practices.
+Over this period, I took part in learning activities, technical workshops, and project work related to AWS Cloud and AI. My main project focus was **Fabric Advisor**, where I reviewed the existing Java 21/Maven backend and SQLite data flow, researched front-end implementation (static HTML/CSS/JavaScript with a Node.js server), and explored AWS options for deploying the web front end (such as S3 and CloudFront). These activities helped me connect theory with practice and better understand how different parts of a system work together.
 
-In terms of work ethic, I consistently demonstrated responsibility, discipline, and a willingness to learn. I also made efforts to communicate effectively, collaborate with others, and complete assigned tasks to the best of my ability.
+In terms of work attitude, I tried to stay responsible, disciplined, and open to learning. I also worked on communicating more clearly, collaborating with others, and completing assigned tasks with care.
 
-To objectively reflect on my internship performance, I evaluated myself based on the following criteria:
+To reflect on my internship performance objectively, I evaluated myself against the following criteria:
 
 | No. | Criteria | Description | Good | Fair | Average |
 | --- | --- | --- | :---: | :---: | :---: |
 | 1 | **Professional knowledge & skills** | Understanding of the field, applying knowledge in practice, and proficiency with relevant tools. | ☐ | ✅ | ☐ |
-| 2 | **Ability to learn** | Ability to acquire new knowledge, adapt to new technologies, and learn independently. | ✅ | ☐ | ☐ |
-| 3 | **Proactiveness** | Taking initiative, actively seeking information, and completing tasks without constant supervision. | ✅ | ☐ | ☐ |
-| 4 | **Sense of responsibility** | Completing assigned tasks responsibly and making efforts to ensure work quality. | ✅ | ☐ | ☐ |
+| 2 | **Ability to learn** | Ability to absorb new knowledge, adapt to new technologies, and learn independently. | ✅ | ☐ | ☐ |
+| 3 | **Proactiveness** | Taking initiative, seeking information actively, and completing tasks without constant supervision. | ✅ | ☐ | ☐ |
+| 4 | **Sense of responsibility** | Completing assigned tasks responsibly and making an effort to ensure work quality. | ✅ | ☐ | ☐ |
 | 5 | **Discipline** | Following schedules, instructions, rules, and established work processes. | ✅ | ☐ | ☐ |
-| 6 | **Progressive mindset** | Being open to feedback, willing to learn from mistakes, and continuously improving. | ✅ | ☐ | ☐ |
-| 7 | **Communication** | Expressing ideas, exchanging information, and reporting work clearly. | ☐ | ✅ | ☐ |
+| 6 | **Progressive mindset** | Being receptive to feedback, learning from mistakes, and continuously improving. | ✅ | ☐ | ☐ |
+| 7 | **Communication** | Presenting ideas, sharing information, and reporting work clearly. | ☐ | ✅ | ☐ |
 | 8 | **Teamwork** | Cooperating with colleagues, sharing information, and contributing to team activities. | ✅ | ☐ | ☐ |
-| 9 | **Professional conduct** | Demonstrating respect, positive attitudes, and appropriate behavior in the workplace. | ✅ | ☐ | ☐ |
-| 10 | **Problem-solving skills** | Identifying problems, analyzing possible solutions, and handling challenges effectively. | ☐ | ✅ | ☐ |
-| 11 | **Contribution to project/team** | Participating in project activities, completing assigned responsibilities, and supporting team objectives. | ✅ | ☐ | ☐ |
-| 12 | **Overall** | General evaluation of my performance, attitude, and development throughout the internship. | ☐ | ✅ | ☐ |
+| 9 | **Professional conduct** | Showing respect, a positive attitude, and appropriate behavior in the workplace. | ✅ | ☐ | ☐ |
+| 10 | **Problem-solving skills** | Identifying issues, analyzing possible solutions, and handling challenges effectively. | ☐ | ✅ | ☐ |
+| 11 | **Contribution to project/team** | Participating in project work, fulfilling responsibilities, and supporting team goals. | ✅ | ☐ | ☐ |
+| 12 | **Overall** | General assessment of my performance, attitude, and growth throughout the internship. | ☐ | ✅ | ☐ |
 
 ### Needs Improvement
 
-Although I achieved positive results in several areas, I recognize that there are still aspects I need to improve:
+Although I made solid progress in several areas, I also recognize areas where I need to improve:
 
-* **Professional knowledge and technical skills:** Continue strengthening my understanding of AWS Cloud, Artificial Intelligence, and programming through further study and practical exercises.
-* **Communication skills:** Improve my ability to express technical ideas clearly, communicate confidently, and report work more effectively.
-* **Problem-solving skills:** Develop stronger analytical thinking, investigate technical issues more systematically, and become more confident in proposing solutions.
-* **Practical experience:** Gain more hands-on experience with real-world projects to improve my ability to apply theoretical knowledge.
+* **Professional knowledge and technical skills:** Continue strengthening my understanding of AWS Cloud, AI, and software development through further study and hands-on practice.
+* **Communication skills:** Improve how I explain technical ideas, communicate more confidently, and provide clearer progress updates.
+* **Problem-solving skills:** Develop a more structured approach to analyzing issues and become more confident in proposing and testing solutions.
+* **Practical experience:** Gain more real project experience to apply what I have learned and handle implementation challenges more effectively.
 
-Overall, I consider my internship a valuable learning experience. I have developed a stronger sense of responsibility, improved my ability to learn independently, and gained useful insights into professional working environments. I will continue working on my weaknesses and building the knowledge and skills necessary for my future career.
+Overall, this internship was a valuable learning experience. It helped me build a stronger sense of responsibility, improve my independent learning, and gain a clearer view of professional work. I plan to keep working on my weaknesses and continue developing the skills needed for my future career.

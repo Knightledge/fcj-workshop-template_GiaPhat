@@ -1,6 +1,6 @@
 ---
 title: "Nhật ký công việc"
-date: 2026-10-03
+date: 2026-10-12
 weight: 1
 chapter: false
 pre: " <b> 1. </b> "
@@ -8,38 +8,50 @@ pre: " <b> 1. </b> "
 
 # Tổng quan quá trình thực tập
 
-Thời gian thực tập: **03/10/2026 – 31/12/2026**.
+Thời gian thực tập: **12/10/2026 – 30/12/2026** (12 tuần, Thứ Hai–Thứ Sáu).
 
-Trong thời gian thực tập thuộc chương trình First Cloud AI Journey (FCAJ) tại AWS, em tham gia các hoạt động nghiên cứu công nghệ AWS và hỗ trợ nghiên cứu dự án **FabricAdvisor AI – An AI-Powered Fabric Recommendation and Clothing Pattern Advisor for Vietnamese Users**.
+Trong thời gian thực tập thuộc chương trình First Cloud AI Journey (FCAJ) tại AWS, em tham gia các hoạt động học tập về AWS và hỗ trợ nghiên cứu, phát triển dự án **Fabric Advisor – An AI-Powered Fabric Recommendation and Clothing Pattern Advisor for Vietnamese Users**.
 
-Ở giai đoạn đầu, em tập trung tìm hiểu môi trường thực tập, kiến thức nền tảng về Cloud Computing và các dịch vụ AWS như IAM, EC2, S3, VPC. Em cũng nghiên cứu thêm về kết nối mạng Cloud, quản lý tài nguyên và các ứng dụng thực tế của AWS.
+Worklog dưới đây ghi lại lịch làm việc theo tuần (Thứ Hai đến Thứ Sáu). Bốn tuần đầu tập trung học các kiến thức và dịch vụ AWS. Các tuần còn lại tập trung nghiên cứu, xây dựng và triển khai dự án Fabric Advisor.
 
-Ở giai đoạn tiếp theo, em tìm hiểu mục tiêu, kiến trúc và quy trình xử lý yêu cầu người dùng của dự án FabricAdvisor AI. Phần công việc em tập trung thực hiện bao gồm xây dựng bản nháp đầu tiên của hệ thống prompt AI, rà soát và hoàn thiện danh sách prompt, xác định các trường dữ liệu đầu ra, nghiên cứu cách biểu diễn yêu cầu bằng JSON và chuẩn bị dữ liệu mẫu phục vụ dự án.
+**Tuần 1–4 (Học về AWS và các dịch vụ AWS):**
+- Tuần 1: Onboarding FCJ, nền tảng điện toán đám mây, hạ tầng toàn cầu AWS và kiến thức cơ bản về IAM.
+- Tuần 2: Dịch vụ compute và storage cốt lõi — Amazon EC2 và Amazon S3 (thực hành).
+- Tuần 3: Nền tảng mạng AWS — Amazon VPC, subnet, định tuyến và kiểm soát bảo mật.
+- Tuần 4: Quản lý chi phí, giám sát và các dịch vụ hỗ trợ — AWS Budgets/Cost Explorer, CloudFront và tổng quan lựa chọn cơ sở dữ liệu.
 
-Em cũng tìm hiểu dự án trích xuất ý định người dùng sử dụng Java và mô hình ngôn ngữ chạy cục bộ, đồng thời ghi nhận một số vấn đề liên quan đến việc diễn giải điều kiện giá trong yêu cầu tiếng Việt.
-
-Trong tháng cuối, em tiếp tục nghiên cứu các nội dung liên quan đến prompt và xử lý dữ liệu, đồng thời phối hợp cùng các thành viên trong nhóm tổng hợp tài liệu, rà soát nội dung và hoàn thiện báo cáo thực tập.
-
-Trong giai đoạn cuối của kỳ thực tập, nhóm đã triển khai thành công dự án FabricAdvisor AI trên AWS theo phạm vi giải pháp thực tế được trình bày trong phần Workshop. Đây là kết quả của quá trình nghiên cứu, phát triển và phối hợp giữa các thành viên trong nhóm, trong đó có những đóng góp của em về thiết kế prompt AI, dữ liệu đầu ra có cấu trúc và chuẩn bị dữ liệu mẫu.
+**Tuần 5–12 (Nghiên cứu và phát triển dự án):**
+- Tuần 5: Rà soát codebase và kiến trúc Fabric Advisor (backend Java 21 Maven CLI, SQLite, Node.js server).
+- Tuần 6: Nghiên cứu cấu trúc front-end và chạy UI Fabric Advisor trên local (HTML/CSS/JS + Node.js).
+- Tuần 7: Nghiên cứu luồng xử lý backend và module trích xuất ý định bằng AI.
+- Tuần 8: Phát triển và tinh chỉnh giao diện front-end.
+- Tuần 9: Tích hợp và kiểm thử end-to-end giữa front-end và API backend.
+- Tuần 10: Nghiên cứu phương án triển khai front-end trên AWS (S3 static hosting, CloudFront).
+- Tuần 11: Chuẩn bị gói triển khai và hoàn thiện tính năng, tài liệu dự án.
+- Tuần 12: Kiểm thử end-to-end cuối, xác minh triển khai và hoàn tất báo cáo thực tập.
 
 ## Nội dung công việc theo tuần
 
-**Tuần 1:** [Làm quen với môi trường thực tập và AWS](1.1-week1/)
+**Tuần 1:** [Onboarding FCJ và nền tảng AWS/Cloud](1.1-week1/)
 
-**Tuần 2:** [Nghiên cứu dịch vụ AWS và thực hành kết nối mạng Cloud](1.2-week2/)
+**Tuần 2:** [Nền tảng Amazon EC2 và Amazon S3](1.2-week2/)
 
-**Tuần 3:** [Rà soát tài nguyên AWS và quản lý chi phí Cloud](1.3-week3/)
+**Tuần 3:** [Nền tảng mạng AWS (VPC)](1.3-week3/)
 
-**Tuần 4:** [Tìm hiểu tổng quan dự án FabricAdvisor AI](1.4-week4/)
+**Tuần 4:** [Quản lý chi phí, CloudFront và tổng quan CSDL](1.4-week4/)
 
-**Tuần 5:** [Chuẩn bị dữ liệu vải mẫu và tài liệu bàn giao cơ sở dữ liệu](1.5-week5/)
+**Tuần 5:** [Rà soát codebase và kiến trúc Fabric Advisor](1.5-week5/)
 
-**Tuần 6:** [Phân tích kiến trúc AI và xây dựng bản nháp hệ thống prompt](1.6-week6/)
+**Tuần 6:** [Cấu trúc front-end và thiết lập chạy local](1.6-week6/)
 
-**Tuần 7:** [Hoàn thiện prompt và rà soát dữ liệu đầu ra có cấu trúc](1.7-week7/)
+**Tuần 7:** [Luồng backend và module trích xuất ý định AI](1.7-week7/)
 
-**Tuần 8:** [Tiếp tục nghiên cứu prompt và rà soát các vấn đề đã ghi nhận](1.8-week8/)
+**Tuần 8:** [Phát triển và tinh chỉnh giao diện front-end](1.8-week8/)
 
-**Tuần 9:** [Tổng hợp nghiên cứu dự án và rà soát tài liệu](1.9-week9/)
+**Tuần 9:** [Tích hợp end-to-end front-end và backend](1.9-week9/)
 
-**Tuần 10:** [Hoàn thiện tài liệu và báo cáo thực tập](1.10-week10/)
+**Tuần 10:** [Phương án triển khai front-end trên AWS (S3/CloudFront)](1.10-week10/)
+
+**Tuần 11:** [Chuẩn bị triển khai và hoàn thiện dự án](1.11-week11/)
+
+**Tuần 12:** [Kiểm thử cuối, xác minh triển khai và hoàn tất báo cáo](1.12-week12/)
