@@ -1,40 +1,45 @@
 ---
 title: "Nhật ký công việc"
-date: 2024-01-01
+date: 2026-10-03
 weight: 1
 chapter: false
 pre: " <b> 1. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
+# Tổng quan quá trình thực tập
 
-**Trong trang này** bạn sẽ cần giới thiệu worklog của bạn **như thế nào**? Bạn hoàn thành chương trình trong vòng **bao nhiêu tuần**? Bạn **đã làm gì** trong các tuần đó?
+Thời gian thực tập: **03/10/2026 – 31/12/2026**.
 
+Trong thời gian thực tập thuộc chương trình First Cloud AI Journey (FCAJ) tại AWS, em tham gia các hoạt động nghiên cứu công nghệ AWS và hỗ trợ nghiên cứu dự án **FabricAdvisor AI – An AI-Powered Fabric Recommendation and Clothing Pattern Advisor for Vietnamese Users**.
 
-Thông thường và cũng là tiêu chuẩn, một worklog được thực hiện trong khoảng 3 tháng (trong suốt thời gian thực tập) với nội dung các tuần như sau:
+Ở giai đoạn đầu, em tập trung tìm hiểu môi trường thực tập, kiến thức nền tảng về Cloud Computing và các dịch vụ AWS như IAM, EC2, S3, VPC. Em cũng nghiên cứu thêm về kết nối mạng Cloud, quản lý tài nguyên và các ứng dụng thực tế của AWS.
 
-**Tuần 1:** [Làm quen với AWS và các dịch vụ cơ bản trong AWS](1.1-week1/)
+Ở giai đoạn tiếp theo, em tìm hiểu mục tiêu, kiến trúc và quy trình xử lý yêu cầu người dùng của dự án FabricAdvisor AI. Phần công việc em tập trung thực hiện bao gồm xây dựng bản nháp đầu tiên của hệ thống prompt AI, rà soát và hoàn thiện danh sách prompt, xác định các trường dữ liệu đầu ra, nghiên cứu cách biểu diễn yêu cầu bằng JSON và chuẩn bị dữ liệu mẫu phục vụ dự án.
 
-**Tuần 2:** [Làm công việc A...](1.2-week2/)
+Em cũng tìm hiểu dự án trích xuất ý định người dùng sử dụng Java và mô hình ngôn ngữ chạy cục bộ, đồng thời ghi nhận một số vấn đề liên quan đến việc diễn giải điều kiện giá trong yêu cầu tiếng Việt.
 
-**Tuần 3:** [Làm công việc B...](1.3-week3/)
+Trong tháng cuối, em tiếp tục nghiên cứu các nội dung liên quan đến prompt và xử lý dữ liệu, đồng thời phối hợp cùng các thành viên trong nhóm tổng hợp tài liệu, rà soát nội dung và hoàn thiện báo cáo thực tập.
 
-**Tuần 4:** [Làm công việc C...](1.4-week4/)
+Trong giai đoạn cuối của kỳ thực tập, nhóm đã triển khai thành công dự án FabricAdvisor AI trên AWS theo phạm vi giải pháp thực tế được trình bày trong phần Workshop. Đây là kết quả của quá trình nghiên cứu, phát triển và phối hợp giữa các thành viên trong nhóm, trong đó có những đóng góp của em về thiết kế prompt AI, dữ liệu đầu ra có cấu trúc và chuẩn bị dữ liệu mẫu.
 
-**Tuần 5:** [Làm công việc D...](1.5-week5/)
+## Nội dung công việc theo tuần
 
-**Tuần 6:** [Làm công việc E...](1.6-week6/)
+**Tuần 1:** [Làm quen với môi trường thực tập và AWS](1.1-week1/)
 
-**Tuần 7:** [Làm công việc G...](1.7-week7/)
+**Tuần 2:** [Nghiên cứu dịch vụ AWS và thực hành kết nối mạng Cloud](1.2-week2/)
 
-**Tuần 8:** [Làm công việc H...](1.8-week8/)
+**Tuần 3:** [Rà soát tài nguyên AWS và quản lý chi phí Cloud](1.3-week3/)
 
-**Tuần 9:** [Làm công việc I...](1.9-week9/)
+**Tuần 4:** [Tìm hiểu tổng quan dự án FabricAdvisor AI](1.4-week4/)
 
-**Tuần 10:** [Làm công việc L...](1.10-week10/)
+**Tuần 5:** [Chuẩn bị dữ liệu vải mẫu và tài liệu bàn giao cơ sở dữ liệu](1.5-week5/)
 
-**Tuần 11:** [Làm công việc M...](1.11-week11/)
+**Tuần 6:** [Phân tích kiến trúc AI và xây dựng bản nháp hệ thống prompt](1.6-week6/)
 
-**Tuần 12:** [Làm công việc N...](1.12-week12/)
+**Tuần 7:** [Hoàn thiện prompt và rà soát dữ liệu đầu ra có cấu trúc](1.7-week7/)
+
+**Tuần 8:** [Tiếp tục nghiên cứu prompt và rà soát các vấn đề đã ghi nhận](1.8-week8/)
+
+**Tuần 9:** [Tổng hợp nghiên cứu dự án và rà soát tài liệu](1.9-week9/)
+
+**Tuần 10:** [Hoàn thiện tài liệu và báo cáo thực tập](1.10-week10/)

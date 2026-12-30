@@ -1,59 +1,23 @@
 ---
 title: "Worklog Tuần 8"
-date: 2024-01-01
-weight: 1
+date: 2026-12-05
+weight: 8
 chapter: false
 pre: " <b> 1.8. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
+## Mục tiêu tuần 8
+Tiếp tục rà soát hoạt động của prompt, tính nhất quán của dữ liệu đầu ra và cách diễn giải yêu cầu người dùng bằng tiếng Việt.
 
-### Mục tiêu tuần 8:
+## Công việc cần thực hiện trong tuần
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
+|---|---|---|---|---|
+| Thứ Hai, 07/12/2026 | Tiếp tục rà soát bản nháp prompt và yêu cầu đầu ra có cấu trúc của FabricAdvisor AI. | 07/12/2026 | 07/12/2026 | AI prompt draft and output-field notes |
+| Thứ Ba, 08/12/2026 | Xem xét lại vấn đề trích xuất ý định được ghi nhận khi chạy thử cục bộ, đặc biệt là các điều kiện giá bằng số. | 08/12/2026 | 08/12/2026 | Local test notes |
+| Thứ Tư, 09/12/2026 | Rà soát cách biểu diễn nhất quán loại vải, chất liệu, mùa sử dụng, sở thích và ngân sách. | 09/12/2026 | 09/12/2026 | FabricAdvisor AI requirements |
+| Thứ Năm, 10/12/2026 | Xem xét bổ sung ví dụ tiếng Việt để nhận diện cách diễn đạt mơ hồ và làm rõ chỉ dẫn prompt. | 10/12/2026 | 10/12/2026 | Prompt research notes |
+| Thứ Sáu, 11/12/2026 | Rà soát các trường hợp lớn hơn, nhỏ hơn và khoảng giá cần được diễn giải chính xác. | 11/12/2026 | 11/12/2026 | Prompt research notes |
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
-
-### Kết quả đạt được tuần 8:
-
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+## Kết quả đạt được trong tuần 8
+Tiếp tục nghiên cứu hoạt động của prompt và cách diễn giải ý định tiếng Việt. Hệ thống hóa các ví dụ và câu hỏi còn tồn tại liên quan đến điều kiện số và dữ liệu đầu ra có cấu trúc. Công việc tập trung rà soát hướng cải thiện, không khẳng định mọi vấn đề trích xuất đã được giải quyết.

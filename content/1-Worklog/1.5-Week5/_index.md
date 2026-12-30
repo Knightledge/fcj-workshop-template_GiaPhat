@@ -1,57 +1,24 @@
 ---
 title: "Week 5 Worklog"
-date: 2024-01-01
-weight: 1
+date: 2026-11-08
+weight: 5
 chapter: false
 pre: " <b> 1.5. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+## Week 5 Objectives
+Prepare sample fabric data and supporting database documentation for the project handover process.
 
-### Week 5 Objectives:
+## Tasks to be carried out this week
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+| Day | Task | Start Date | Completion Date | Reference Material |
+|---|---|---|---|---|
+| Monday, 09/11/2026 | Reviewed the existing fabric information requirements and the structure of the SQLite data layer. | 09/11/2026 | 09/11/2026 | [SQLite documentation](https://www.sqlite.org/docs.html) |
+| Tuesday, 10/11/2026 | Prepared a SQLite handover database containing 14 sample fabric records. | 10/11/2026 | 10/11/2026 | Project SQLite database |
+| Wednesday, 11/11/2026 | Reviewed the structure and information represented by the sample fabric records. | 11/11/2026 | 11/11/2026 | Project SQLite database |
+| Thursday, 12/11/2026 | Updated related project code and configuration where required for the handover. *(Work from home)* | 12/11/2026 | 12/11/2026 | FabricAdvisor AI project repository |
+| Friday, 13/11/2026 | Updated the project README with relevant database and setup information. | 13/11/2026 | 13/11/2026 | Project README |
+| Monday, 16/11/2026 | Created DATABASE_HANDOVER.md to describe the database structure and handover information. | 16/11/2026 | 16/11/2026 | DATABASE_HANDOVER.md |
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
-
-### Week 5 Achievements:
-
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+## Week 5 Achievements
+Prepared a SQLite handover database containing 14 sample fabric records and created supporting documentation. Updated related project information and shared the materials for review. The receiving side still needed to verify the handover; full integration was not assumed.

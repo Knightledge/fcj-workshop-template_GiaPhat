@@ -1,59 +1,25 @@
 ---
 title: "Worklog Tuần 10"
-date: 2024-01-01
-weight: 2
+date: 2026-12-23
+weight: 10
 chapter: false
 pre: " <b> 1.10. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
+## Mục tiêu tuần 10
+Rà soát kết quả thực tập, tổng hợp tài liệu song ngữ và phối hợp cùng nhóm hoàn thiện nội dung báo cáo cuối kỳ.
 
-### Mục tiêu tuần 10:
+## Công việc cần thực hiện trong tuần
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
+|---|---|---|---|---|
+| Thứ Tư, 23/12/2026 | Tiếp tục rà soát kết quả nghiên cứu và ghi chú kỹ thuật liên quan đến FabricAdvisor AI. | 23/12/2026 | 23/12/2026 | FabricAdvisor AI project documentation |
+| Thứ Năm, 24/12/2026 | Phối hợp với các thành viên trong nhóm tổng hợp tài liệu dự án và tóm tắt hoạt động thực tập. | 24/12/2026 | 24/12/2026 | Team report materials |
+| Thứ Sáu, 25/12/2026 | Rà soát sự khác biệt giữa tài liệu đã chuẩn bị, kết quả chạy thử cục bộ, vấn đề chưa giải quyết và định hướng công việc tiếp theo. *(Làm việc tại nhà)* | 25/12/2026 | 25/12/2026 | Project review notes |
+| Thứ Hai, 28/12/2026 | Sắp xếp Worklog và các nội dung hỗ trợ trên website Hugo bằng tiếng Việt và tiếng Anh. | 28/12/2026 | 28/12/2026 | FCJ internship report website |
+| Thứ Ba, 29/12/2026 | Kiểm tra cấu trúc báo cáo, mốc thời gian từng tuần, mô tả dự án và tính nhất quán với hai báo cáo tháng đầu. | 29/12/2026 | 29/12/2026 | Monthly internship reports and Worklog |
+| Thứ Tư, 30/12/2026 | Phối hợp cùng nhóm chuẩn bị và hoàn thiện tài liệu báo cáo thực tập. | 30/12/2026 | 30/12/2026 | Final internship report materials |
+| Thứ Năm, 31/12/2026 | Rà soát tính chính xác và nhất quán của tài liệu trước khi hoàn tất. | 31/12/2026 | 31/12/2026 | Final internship report materials |
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
-
-### Kết quả đạt được tuần 10:
-
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+## Kết quả đạt được trong tuần 10
+Tổng hợp nội dung nghiên cứu và tài liệu thực tập, rà soát Worklog song ngữ và phối hợp cùng nhóm chuẩn bị báo cáo cuối kỳ. Nhóm đã triển khai thành công FabricAdvisor AI trên AWS, đánh dấu việc hoàn thành giải pháp trong phạm vi triển khai thực tế được trình bày tại phần Workshop. Những đóng góp của em vào kết quả chung tập trung vào việc xây dựng bản nháp hệ thống prompt AI, hoàn thiện danh sách prompt và các trường dữ liệu đầu ra, chuẩn bị dữ liệu mẫu và hỗ trợ tổng hợp tài liệu dự án.

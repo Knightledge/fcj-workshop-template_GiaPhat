@@ -1,59 +1,25 @@
 ---
 title: "Worklog Tuần 2"
-date: 2024-01-01
-weight: 1
+date: 2026-10-12
+weight: 2
 chapter: false
 pre: " <b> 1.2. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
+## Mục tiêu tuần 2
+Xây dựng kiến thức nền tảng về AWS và có trải nghiệm thực hành với các dịch vụ Cloud cơ bản cũng như kết nối hybrid.
 
-### Mục tiêu tuần 2:
+## Công việc cần thực hiện trong tuần
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
+|---|---|---|---|---|
+| Thứ Hai, 12/10/2026 | Tạo tài khoản AWS Free Tier và kích hoạt khoản tín dụng đào tạo được cấp. | 12/10/2026 | 12/10/2026 | [AWS Free Tier](https://aws.amazon.com/free/) |
+| Thứ Ba, 13/10/2026 | Làm quen với AWS Management Console và tìm hiểu chức năng của IAM. | 13/10/2026 | 13/10/2026 | [AWS IAM documentation](https://docs.aws.amazon.com/iam/) |
+| Thứ Tư, 14/10/2026 | Tìm hiểu vai trò của EC2 và S3 trong hạ tầng Cloud. | 14/10/2026 | 14/10/2026 | [Amazon EC2](https://docs.aws.amazon.com/ec2/) and [Amazon S3](https://docs.aws.amazon.com/s3/) |
+| Thứ Năm, 15/10/2026 | Nghiên cứu các khái niệm VPC và cấu trúc cơ bản của mạng Cloud. | 15/10/2026 | 15/10/2026 | [Amazon VPC documentation](https://docs.aws.amazon.com/vpc/) |
+| Thứ Sáu, 16/10/2026 | Thực hành các thao tác AWS cơ bản trong hoạt động học tập của kỳ thực tập. | 16/10/2026 | 16/10/2026 | AWS Management Console and training notes |
+| Thứ Hai, 19/10/2026 | Cấu hình và kiểm tra kết nối AWS Site-to-Site VPN trong quá trình thực hành mạng Cloud. | 19/10/2026 | 19/10/2026 | [AWS Site-to-Site VPN](https://docs.aws.amazon.com/vpn/latest/s2svpn/) |
+| Thứ Ba, 20/10/2026 | Tìm hiểu cách kết nối VPN liên kết môi trường on-premises với Amazon VPC. | 20/10/2026 | 20/10/2026 | [AWS Site-to-Site VPN documentation](https://docs.aws.amazon.com/vpn/latest/s2svpn/) |
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
-
-### Kết quả đạt được tuần 2:
-
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+## Kết quả đạt được trong tuần 2
+Nắm được kiến thức nền tảng về IAM, EC2, S3 và VPC, đồng thời có trải nghiệm thực hành AWS Site-to-Site VPN. Hiểu rõ hơn về mạng Cloud và mối liên hệ giữa các dịch vụ hạ tầng cơ bản.

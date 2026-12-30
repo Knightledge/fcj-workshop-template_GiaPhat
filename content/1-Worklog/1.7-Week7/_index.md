@@ -1,57 +1,25 @@
 ---
 title: "Week 7 Worklog"
-date: 2024-01-01
-weight: 1
+date: 2026-11-26
+weight: 7
 chapter: false
 pre: " <b> 1.7. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+## Week 7 Objectives
+Study the intent-extraction component, refine the prompt list and output fields, and review local testing observations.
 
-### Week 7 Objectives:
+## Tasks to be carried out this week
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+| Day | Task | Start Date | Completion Date | Reference Material |
+|---|---|---|---|---|
+| Thursday, 26/11/2026 | Analyzed the fabric-intent-extractor repository and its Java 21 and Maven project structure. | 26/11/2026 | 26/11/2026 | fabric-intent-extractor repository |
+| Friday, 27/11/2026 | Studied the proposed Llama 3.2 Instruct 3B Q4_K_M local workflow and communication with llama.cpp. | 27/11/2026 | 27/11/2026 | [llama.cpp repository](https://github.com/ggml-org/llama.cpp) |
+| Monday, 30/11/2026 | Reviewed the use of Jackson for processing JSON data in Java. | 30/11/2026 | 30/11/2026 | [Jackson documentation](https://github.com/FasterXML/jackson) |
+| Tuesday, 01/12/2026 | Studied JSON Schema concepts for describing and validating structured output. | 01/12/2026 | 01/12/2026 | [JSON Schema documentation](https://json-schema.org/learn) |
+| Wednesday, 02/12/2026 | Refined the prompt list and output-field definitions based on fabric-recommendation requirements. | 02/12/2026 | 02/12/2026 | Prompt list and output-field notes |
+| Thursday, 03/12/2026 | Executed a local compile and run flow and observed an HTTP 200 response from the chat-completion endpoint. | 03/12/2026 | 03/12/2026 | Local test notes and fabric-intent-extractor |
+| Friday, 04/12/2026 | Tested a Vietnamese fabric-related request and recorded an issue with the interpretation of the phrase “trên 200000”. | 04/12/2026 | 04/12/2026 | Local test notes |
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
-
-### Week 7 Achievements:
-
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+## Week 7 Achievements
+Refined the prompt list and structured output definitions, and gained practical exposure to local Java/Maven execution and API testing. One test showed that “trên 200000” was interpreted as a target price rather than a lower-bound condition. An HTTP 200 response did not establish semantic correctness or completion of the full AI workflow.

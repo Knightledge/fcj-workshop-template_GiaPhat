@@ -1,59 +1,25 @@
 ---
 title: "Worklog Tuần 3"
-date: 2024-01-01
-weight: 1
+date: 2026-10-21
+weight: 3
 chapter: false
 pre: " <b> 1.3. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
+## Mục tiêu tuần 3
+Rà soát môi trường AWS lab, tìm hiểu quản lý vòng đời tài nguyên và nâng cao nhận thức về chi phí Cloud.
 
-### Mục tiêu tuần 3:
+## Công việc cần thực hiện trong tuần
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
+|---|---|---|---|---|
+| Thứ Tư, 21/10/2026 | Rà soát môi trường AWS lab sau các hoạt động thực hành Cloud trước đó. | 21/10/2026 | 21/10/2026 | AWS Management Console and lab notes |
+| Thứ Năm, 22/10/2026 | Xác định những tài nguyên lab không còn sử dụng cần được rà soát. | 22/10/2026 | 22/10/2026 | AWS resource inventory |
+| Thứ Sáu, 23/10/2026 | Dọn dẹp các tài nguyên lab không còn sử dụng nhằm tránh tiêu thụ tài nguyên không cần thiết. | 23/10/2026 | 23/10/2026 | [AWS resource management](https://docs.aws.amazon.com/) |
+| Thứ Hai, 26/10/2026 | Tìm hiểu các thao tác theo dõi billing và khái niệm quản lý chi phí cơ bản. | 26/10/2026 | 26/10/2026 | [AWS Billing and Cost Management](https://docs.aws.amazon.com/cost-management/) |
+| Thứ Ba, 27/10/2026 | Nghiên cứu cách lựa chọn và sử dụng tài nguyên ảnh hưởng đến chi phí Cloud. | 27/10/2026 | 27/10/2026 | [AWS Cost Management](https://aws.amazon.com/aws-cost-management/) |
+| Thứ Tư, 28/10/2026 | Rà soát các nội dung về hạ tầng và ngân sách được trình bày trong đề xuất FabricAdvisor AI. | 28/10/2026 | 28/10/2026 | FabricAdvisor AI project proposal |
+| Thứ Năm, 29/10/2026 | Tổng hợp những nội dung đã học được từ giai đoạn tìm hiểu AWS ban đầu. | 29/10/2026 | 29/10/2026 | Personal learning notes and AWS documentation |
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
-
-### Kết quả đạt được tuần 3:
-
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+## Kết quả đạt được trong tuần 3
+Hoàn thành nhóm hoạt động học AWS ban đầu thông qua việc rà soát tài nguyên lab và tìm hiểu quản lý chi phí cơ bản. Nâng cao nhận thức về dọn dẹp tài nguyên và cân nhắc ngân sách. Đề xuất dự án được sử dụng làm tài liệu tham khảo về hạ tầng, không phải bằng chứng ứng dụng đã được triển khai.

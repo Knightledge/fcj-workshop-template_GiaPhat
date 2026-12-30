@@ -1,58 +1,25 @@
 ---
 title: "Worklog Tuần 6"
-date: 2024-01-01
-weight: 1
+date: 2026-11-17
+weight: 6
 chapter: false
 pre: " <b> 1.6. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
+## Mục tiêu tuần 6
+Nghiên cứu kiến trúc liên quan đến AI và chuẩn bị cấu trúc prompt ban đầu dựa trên yêu cầu tư vấn vải của dự án.
 
-### Mục tiêu tuần 6:
+## Công việc cần thực hiện trong tuần
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
+|---|---|---|---|---|
+| Thứ Ba, 17/11/2026 | Tiếp tục rà soát kiến trúc FabricAdvisor AI gồm Java 21, Spring Boot, SQLite và cơ chế chạy mô hình cục bộ thông qua llama.cpp. | 17/11/2026 | 17/11/2026 | FabricAdvisor AI architecture notes |
+| Thứ Tư, 18/11/2026 | Tìm hiểu vai trò dự kiến của mô hình Gemma 3 4B trong thiết kế dự án. | 18/11/2026 | 18/11/2026 | [Gemma models](https://ai.google.dev/gemma) |
+| Thứ Năm, 19/11/2026 | Tìm hiểu vai trò dự kiến của bộ đánh giá Qwen 2.5 7B trong thiết kế dự án. | 19/11/2026 | 19/11/2026 | [Qwen model information](https://huggingface.co/Qwen) |
+| Thứ Sáu, 20/11/2026 | Nghiên cứu yêu cầu người dùng và các thuộc tính vải mà quy trình tư vấn cần nhận diện. | 20/11/2026 | 20/11/2026 | FabricAdvisor AI project requirements |
+| Thứ Hai, 23/11/2026 | Xây dựng bản nháp đầu tiên của hệ thống prompt AI dựa trên quy trình tư vấn vải dự kiến. | 23/11/2026 | 23/11/2026 | AI prompt draft and project notes |
+| Thứ Ba, 24/11/2026 | Xem xét cách prompt cần giữ đúng ý định người dùng và cung cấp thông tin cho các trường dữ liệu đầu ra có cấu trúc. | 24/11/2026 | 24/11/2026 | AI prompt draft and output-field notes |
+| Thứ Tư, 25/11/2026 | Ghi nhận những nội dung prompt cần tiếp tục hoàn thiện và xác minh. | 25/11/2026 | 25/11/2026 | Prompt research notes |
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
-
-### Kết quả đạt được tuần 6:
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+## Kết quả đạt được trong tuần 6
+Hoàn thành bản nháp đầu tiên của hệ thống prompt AI và hiểu rõ hơn mối liên hệ giữa kiến trúc dự kiến, vai trò các mô hình và yêu cầu người dùng trong xử lý ý định. Hệ thống prompt vẫn ở giai đoạn bản nháp và nghiên cứu.

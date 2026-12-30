@@ -1,59 +1,25 @@
 ---
 title: "Worklog Tuần 7"
-date: 2024-01-01
-weight: 1
+date: 2026-11-26
+weight: 7
 chapter: false
 pre: " <b> 1.7. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
+## Mục tiêu tuần 7
+Nghiên cứu thành phần trích xuất ý định, hoàn thiện danh sách prompt và trường dữ liệu đầu ra, đồng thời rà soát kết quả kiểm tra cục bộ.
 
-### Mục tiêu tuần 7:
+## Công việc cần thực hiện trong tuần
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
+|---|---|---|---|---|
+| Thứ Năm, 26/11/2026 | Phân tích repository fabric-intent-extractor và cấu trúc dự án Java 21, Maven. | 26/11/2026 | 26/11/2026 | fabric-intent-extractor repository |
+| Thứ Sáu, 27/11/2026 | Tìm hiểu quy trình chạy cục bộ Llama 3.2 Instruct 3B Q4_K_M và cơ chế giao tiếp với llama.cpp. | 27/11/2026 | 27/11/2026 | [llama.cpp repository](https://github.com/ggml-org/llama.cpp) |
+| Thứ Hai, 30/11/2026 | Tìm hiểu cách sử dụng Jackson để xử lý dữ liệu JSON trong Java. | 30/11/2026 | 30/11/2026 | [Jackson documentation](https://github.com/FasterXML/jackson) |
+| Thứ Ba, 01/12/2026 | Nghiên cứu các khái niệm JSON Schema để mô tả và xác thực dữ liệu đầu ra có cấu trúc. | 01/12/2026 | 01/12/2026 | [JSON Schema documentation](https://json-schema.org/learn) |
+| Thứ Tư, 02/12/2026 | Hoàn thiện danh sách prompt và định nghĩa trường dữ liệu đầu ra theo yêu cầu tư vấn vải. | 02/12/2026 | 02/12/2026 | Prompt list and output-field notes |
+| Thứ Năm, 03/12/2026 | Thực hiện quy trình biên dịch và chạy thử cục bộ, ghi nhận phản hồi HTTP 200 từ chat-completion endpoint. | 03/12/2026 | 03/12/2026 | Local test notes and fabric-intent-extractor |
+| Thứ Sáu, 04/12/2026 | Kiểm tra một yêu cầu tiếng Việt liên quan đến vải và ghi nhận lỗi diễn giải cụm “trên 200000”. | 04/12/2026 | 04/12/2026 | Local test notes |
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
-
-### Kết quả đạt được tuần 7:
-
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+## Kết quả đạt được trong tuần 7
+Hoàn thiện danh sách prompt và định nghĩa dữ liệu đầu ra có cấu trúc, đồng thời có trải nghiệm chạy thử Java/Maven và kiểm tra API cục bộ. Một trường hợp kiểm tra cho thấy cụm “trên 200000” bị hiểu thành giá mục tiêu thay vì điều kiện giá tối thiểu. Phản hồi HTTP 200 không chứng minh ý nghĩa được trích xuất chính xác hoặc toàn bộ quy trình AI đã hoàn thành.
