@@ -1,23 +1,20 @@
 ---
 title: "Week 8 Worklog"
-date: 2026-12-05
+date: 2026-12-01
 weight: 8
 chapter: false
 pre: " <b> 1.8. </b> "
 ---
 
 ## Week 8 Objectives
-Continue reviewing prompt behavior, output consistency, and the interpretation of Vietnamese user requirements.
+Continue researching front-end implementation and begin studying AWS options for hosting the web front end.
 
 ## Tasks to be carried out this week
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 |---|---|---|---|---|
-| Monday, 07/12/2026 | Continued reviewing the prompt draft and structured output requirements for FabricAdvisor AI. | 07/12/2026 | 07/12/2026 | AI prompt draft and output-field notes |
-| Tuesday, 08/12/2026 | Revisited the intent-extraction issue observed during local testing, particularly numerical price conditions. | 08/12/2026 | 08/12/2026 | Local test notes |
-| Wednesday, 09/12/2026 | Reviewed how fabric type, material, season, preferences, and budget could be represented consistently. | 09/12/2026 | 09/12/2026 | FabricAdvisor AI requirements |
-| Thursday, 10/12/2026 | Considered additional Vietnamese examples to identify ambiguous expressions and clarify prompt instructions. | 10/12/2026 | 10/12/2026 | Prompt research notes |
-| Friday, 11/12/2026 | Reviewed greater-than, less-than, and price-range conditions as cases requiring careful interpretation. | 11/12/2026 | 11/12/2026 | Prompt research notes |
+| Tuesday, 01/12/2026 | Researched front-end structure and UI components for the Fabric Advisor web interface (the static HTML/CSS/JavaScript pages and the Node.js server that exposes the backend API). | 01/12/2026 | 01/12/2026 | [MDN Web Docs](https://developer.mozilla.org/), [Node.js documentation](https://nodejs.org/docs/latest/api/) |
+| Thursday, 03/12/2026 | Researched AWS options for hosting the web front end, focusing on Amazon S3 static website hosting. | 03/12/2026 | 03/12/2026 | [Amazon S3 static website hosting](https://docs.aws.amazon.com/AmazonS3/latest/userguide/WebsiteHosting.html) |
 
 ## Week 8 Achievements
-Continued research on prompt behavior and Vietnamese intent interpretation. Organized examples and outstanding questions related to numerical conditions and structured output. The work focused on reviewing possible improvements; it did not claim that all extraction issues had been resolved.
+Refined the Fabric Advisor front-end implementation direction and gained an initial understanding of how the web front end could be hosted on AWS.

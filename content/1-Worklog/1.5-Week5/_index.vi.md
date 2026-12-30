@@ -1,24 +1,19 @@
 ---
 title: "Worklog Tuần 5"
-date: 2026-11-08
+date: 2026-11-10
 weight: 5
 chapter: false
 pre: " <b> 1.5. </b> "
 ---
 
 ## Mục tiêu tuần 5
-Chuẩn bị dữ liệu vải mẫu và tài liệu cơ sở dữ liệu hỗ trợ quá trình bàn giao dự án.
+Tìm hiểu cấu trúc hiện tại của dự án Fabric Advisor và luồng xử lý yêu cầu dự kiến.
 
 ## Công việc cần thực hiện trong tuần
 
 | Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
 |---|---|---|---|---|
-| Thứ Hai, 09/11/2026 | Rà soát yêu cầu thông tin vải và cấu trúc lớp dữ liệu SQLite hiện có. | 09/11/2026 | 09/11/2026 | [SQLite documentation](https://www.sqlite.org/docs.html) |
-| Thứ Ba, 10/11/2026 | Chuẩn bị cơ sở dữ liệu SQLite bàn giao gồm 14 bản ghi vải mẫu. | 10/11/2026 | 10/11/2026 | Project SQLite database |
-| Thứ Tư, 11/11/2026 | Rà soát cấu trúc và các thông tin được biểu diễn trong những bản ghi vải mẫu. | 11/11/2026 | 11/11/2026 | Project SQLite database |
-| Thứ Năm, 12/11/2026 | Cập nhật các nội dung code và cấu hình liên quan khi cần thiết để phục vụ bàn giao. *(Làm việc tại nhà)* | 12/11/2026 | 12/11/2026 | FabricAdvisor AI project repository |
-| Thứ Sáu, 13/11/2026 | Cập nhật README của dự án với các thông tin liên quan đến cơ sở dữ liệu và thiết lập. | 13/11/2026 | 13/11/2026 | Project README |
-| Thứ Hai, 16/11/2026 | Tạo DATABASE_HANDOVER.md để mô tả cấu trúc cơ sở dữ liệu và thông tin bàn giao. | 16/11/2026 | 16/11/2026 | DATABASE_HANDOVER.md |
+| Thứ Ba, 10/11/2026 | Rà soát repository Fabric Advisor, bao gồm backend Java 21 Maven (CLI trích xuất ý định vải), lớp dữ liệu SQLite, cách tiếp cận suy luận AI cục bộ và luồng dự kiến từ yêu cầu người dùng đến truy xuất dữ liệu vải. | 10/11/2026 | 10/11/2026 | Repository Fabric Advisor, [Java documentation](https://docs.oracle.com/en/java/), [SQLite documentation](https://www.sqlite.org/docs.html), [Maven documentation](https://maven.apache.org/guides/) |
 
 ## Kết quả đạt được trong tuần 5
-Chuẩn bị cơ sở dữ liệu SQLite bàn giao gồm 14 bản ghi vải mẫu và tạo tài liệu hướng dẫn liên quan. Cập nhật thông tin dự án và chia sẻ tài liệu để rà soát. Phía tiếp nhận vẫn cần xác minh nội dung bàn giao; chưa xem đây là tích hợp hoàn chỉnh.
+Hiểu rõ hơn về các thành phần hiện có của Fabric Advisor (backend Java, dữ liệu SQLite và luồng AI trích xuất/xếp hạng), tạo cơ sở cho công việc phát triển front-end và triển khai ở các giai đoạn sau.
