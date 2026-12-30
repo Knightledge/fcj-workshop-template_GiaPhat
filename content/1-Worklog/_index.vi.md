@@ -8,7 +8,7 @@ pre: " <b> 1. </b> "
 
 # Tổng quan quá trình thực tập
 
-Thời gian thực tập: **16/10/2026 – 30/12/2026** (12 tuần).
+Thời gian thực tập: **12/10/2026 – 31/12/2026** (12 tuần).
 
 Trong thời gian thực tập thuộc chương trình First Cloud AI Journey (FCAJ) tại AWS, em tham gia các hoạt động học tập về AWS và hỗ trợ nghiên cứu, phát triển dự án **Fabric Advisor – An AI-Powered Fabric Recommendation and Clothing Pattern Advisor for Vietnamese Users**.
 

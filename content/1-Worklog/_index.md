@@ -8,7 +8,7 @@ pre: " <b> 1. </b> "
 
 # Internship Overview
 
-Internship period: **October 16, 2026 – December 30, 2026** (12 weeks).
+Internship period: **October 12, 2026 – December 31, 2026** (12 weeks).
 
 During my internship in the First Cloud AI Journey (FCAJ) program at AWS, I participated in AWS learning activities and supported the research and development of the **Fabric Advisor – An AI-Powered Fabric Recommendation and Clothing Pattern Advisor for Vietnamese Users** project.
 
