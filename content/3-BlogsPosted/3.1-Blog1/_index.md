@@ -8,7 +8,7 @@ pre: " <b> 3.1. </b> "
 
 # AWS FAULT INJECTION SERVICE: ENHANCING SYSTEM RESILIENCE THROUGH CONTROLLED CHAOS ENGINEERING
 
-![Blog 1](/fcj-workshop-template/images/Blog1.jpg)
+![AWS Fault Injection Service architecture](fault-injection-service.png)
 
 **Publication date:** December 25, 2026
 
@@ -111,8 +111,6 @@ A sensible approach is to start with simple experiments, understand the service 
 The article was published on AWS Study Group by Hoàng Nguyễn, a member of our team.
 
 [View the published Facebook post](https://web.facebook.com/groups/awsstudygroupfcj/permalink/2382576232507335/?rdid=AJsGSGAEqwwkr5JE)
-
-<!-- Add the article image or architecture diagram here. -->
 
 ## Reference
 

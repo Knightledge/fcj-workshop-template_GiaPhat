@@ -8,7 +8,7 @@ pre: " <b> 3.3. </b> "
 
 # AMAZON BRAKET: TIẾP CẬN TÍNH TOÁN LƯỢNG TỬ TRÊN NỀN TẢNG ĐIỆN TOÁN ĐÁM MÂY
 
-![Blog 3](/fcj-workshop-template/images/Blog3.jpg)
+![Kiến trúc Amazon Braket](braket.png)
 
 **Ngày đăng:** 25/12/2026
 

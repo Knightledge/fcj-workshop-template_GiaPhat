@@ -8,7 +8,7 @@ pre: " <b> 3.1. </b> "
 
 # AWS FAULT INJECTION SERVICE: NÂNG CAO KHẢ NĂNG CHỊU LỖI THÔNG QUA CHAOS ENGINEERING CÓ KIỂM SOÁT
 
-![Blog 1](/fcj-workshop-template/images/Blog1.jpg)
+![Kiến trúc AWS Fault Injection Service](fault-injection-service.png)
 
 **Ngày đăng:** 25/12/2026
 
@@ -111,8 +111,6 @@ Một cách tiếp cận hợp lý là bắt đầu với những thử nghiệm
 Bài viết được đăng tải trên AWS Study Group bởi Hoàng Nguyễn, một thành viên trong nhóm.
 
 [Xem bài viết trên Facebook](https://web.facebook.com/groups/awsstudygroupfcj/permalink/2382576232507335/?rdid=AJsGSGAEqwwkr5JE)
-
-<!-- Thêm hình ảnh bài viết hoặc sơ đồ kiến trúc tại đây. -->
 
 ## Tài liệu tham khảo
 

@@ -8,7 +8,7 @@ pre: " <b> 3.2. </b> "
 
 # AWS GROUND STATION: OPTIMIZING SATELLITE DATA ACQUISITION AND PROCESSING ON THE CLOUD
 
-![Blog 2](/fcj-workshop-template/images/Blog2.jpg)
+![AWS Ground Station architecture](ground-station.png)
 
 **Publication date:** December 25, 2026
 
@@ -87,8 +87,6 @@ The service demonstrates that cloud computing is not limited to web applications
 The article was published on AWS Study Group by Hoàng Nguyễn, a member of our team.
 
 [View the published Facebook post](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2382617192503239/)
-
-<!-- Add the article image or architecture diagram here. -->
 
 ## Reference
 

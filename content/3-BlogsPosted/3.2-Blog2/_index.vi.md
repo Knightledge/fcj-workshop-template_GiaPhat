@@ -8,7 +8,7 @@ pre: " <b> 3.2. </b> "
 
 # AWS GROUND STATION: TỐI ƯU HÓA VIỆC THU NHẬN VÀ XỬ LÝ DỮ LIỆU VỆ TINH TRÊN NỀN TẢNG ĐIỆN TOÁN ĐÁM MÂY
 
-![Blog 2](/fcj-workshop-template/images/Blog2.jpg)
+![Kiến trúc AWS Ground Station](ground-station.png)
 
 **Ngày đăng:** 25/12/2026
 
@@ -87,8 +87,6 @@ Dịch vụ này cho thấy năng lực của điện toán đám mây không ch
 Bài viết được đăng tải trên AWS Study Group bởi Hoàng Nguyễn, một thành viên trong nhóm.
 
 [Xem bài viết trên Facebook](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2382617192503239/)
-
-<!-- Thêm hình ảnh bài viết hoặc sơ đồ kiến trúc tại đây. -->
 
 ## Tài liệu tham khảo
 
