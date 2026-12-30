@@ -14,7 +14,7 @@ Get familiar with the FCJ internship environment and build a foundation in cloud
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 |---|---|---|---|---|
-| Friday, 16/10/2026 | Completed FCJ onboarding (team workflow, internship rules, and reporting expectations), reviewed the Fabric Advisor project overview, and studied cloud/AWS fundamentals (IaaS/PaaS/SaaS, shared responsibility model, AWS global infrastructure, Management Console, and IAM basics). | 16/10/2026 | 16/10/2026 | FCJ onboarding materials, Fabric Advisor proposal; https://aws.amazon.com/what-is-cloud-computing/; https://docs.aws.amazon.com/iam/ |
+| Friday| Completed FCJ onboarding (team workflow, internship rules, and reporting expectations), reviewed the Fabric Advisor project overview, and studied cloud/AWS fundamentals (IaaS/PaaS/SaaS, shared responsibility model, AWS global infrastructure, Management Console, and IAM basics). | 16/10/2026 | 16/10/2026 | FCJ onboarding materials, Fabric Advisor proposal; https://aws.amazon.com/what-is-cloud-computing/; https://docs.aws.amazon.com/iam/ |
 
 ## Week 1 Achievements
 

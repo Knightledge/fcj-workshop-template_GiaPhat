@@ -14,11 +14,11 @@ Research the front-end structure and run the Fabric Advisor UI locally.
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 |---|---|---|---|---|
-| Monday, 16/11/2026 | Reviewed the static front-end files (index.html, styles.css, app.js) and their responsibilities. | 16/11/2026 | 16/11/2026 | [developer.mozilla.org](https://developer.mozilla.org/) |
-| Tuesday, 17/11/2026 | Studied how app.js sends requests to the Node.js server and renders the returned fabric recommendations. | 17/11/2026 | 17/11/2026 | [nodejs.org/docs/latest/api](https://nodejs.org/docs/latest/api/) |
-| Wednesday, 18/11/2026 | Set up and ran the local Node.js server (server.js) and verified the UI loads in the browser. | 18/11/2026 | 18/11/2026 | Fabric Advisor repository |
-| Thursday, 19/11/2026 | Tested the end-to-end local flow with sample inputs and recorded observed behavior and errors. | 19/11/2026 | 19/11/2026 | Browser DevTools |
-| Friday, 20/11/2026 | Noted UI/UX issues and improvement ideas for the search and result display. | 20/11/2026 | 20/11/2026 | Team notes |
+| Monday | Reviewed the static front-end files (index.html, styles.css, app.js) and their responsibilities. | 16/11/2026 | 16/11/2026 | [developer.mozilla.org](https://developer.mozilla.org/) |
+| Tuesday | Studied how app.js sends requests to the Node.js server and renders the returned fabric recommendations. | 17/11/2026 | 17/11/2026 | [nodejs.org/docs/latest/api](https://nodejs.org/docs/latest/api/) |
+| Wednesday | Set up and ran the local Node.js server (server.js) and verified the UI loads in the browser. | 18/11/2026 | 18/11/2026 | Fabric Advisor repository |
+| Thursday | Tested the end-to-end local flow with sample inputs and recorded observed behavior and errors. | 19/11/2026 | 19/11/2026 | Browser DevTools |
+| Friday | Noted UI/UX issues and improvement ideas for the search and result display. | 20/11/2026 | 20/11/2026 | Team notes |
 
 ## Week 6 Achievements
 

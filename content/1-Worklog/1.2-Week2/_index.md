@@ -14,11 +14,11 @@ Learn core AWS compute and storage services (EC2, S3) and practice basic operati
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 |---|---|---|---|---|
-| Monday, 19/10/2026 | Studied Amazon EC2 concepts: instance types, AMIs, key pairs, security groups, and pricing options. | 19/10/2026 | 19/10/2026 | [docs.aws.amazon.com/ec2](https://docs.aws.amazon.com/ec2/) |
-| Tuesday, 20/10/2026 | Practiced launching and connecting to an EC2 instance in the lab; reviewed security group rules and basic Linux access. | 20/10/2026 | 20/10/2026 | [docs.aws.amazon.com/AWSEC2/latest/UserGuide/EC2_GetStarte...](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EC2_GetStarted.html) |
-| Wednesday, 21/10/2026 | Studied Amazon S3 concepts: buckets, objects, storage classes, versioning, and bucket policies. | 21/10/2026 | 21/10/2026 | [docs.aws.amazon.com/s3](https://docs.aws.amazon.com/s3/) |
-| Thursday, 22/10/2026 | Practiced creating an S3 bucket, uploading objects, and configuring basic permissions/static-hosting settings. | 22/10/2026 | 22/10/2026 | [docs.aws.amazon.com/AmazonS3/latest/userguide/WebsiteHost...](https://docs.aws.amazon.com/AmazonS3/latest/userguide/WebsiteHosting.html) |
-| Friday, 23/10/2026 | Compared EC2 and S3 use cases for a web project; documented how Fabric Advisor could use S3 for the front end. | 23/10/2026 | 23/10/2026 | [docs.aws.amazon.com/whitepapers](https://docs.aws.amazon.com/whitepapers/) |
+| Monday | Studied Amazon EC2 concepts: instance types, AMIs, key pairs, security groups, and pricing options. | 19/10/2026 | 19/10/2026 | [docs.aws.amazon.com/ec2](https://docs.aws.amazon.com/ec2/) |
+| Tuesday | Practiced launching and connecting to an EC2 instance in the lab; reviewed security group rules and basic Linux access. | 20/10/2026 | 20/10/2026 | [docs.aws.amazon.com/AWSEC2/latest/UserGuide/EC2_GetStarte...](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EC2_GetStarted.html) |
+| Wednesday | Studied Amazon S3 concepts: buckets, objects, storage classes, versioning, and bucket policies. | 21/10/2026 | 21/10/2026 | [docs.aws.amazon.com/s3](https://docs.aws.amazon.com/s3/) |
+| Thursday | Practiced creating an S3 bucket, uploading objects, and configuring basic permissions/static-hosting settings. | 22/10/2026 | 22/10/2026 | [docs.aws.amazon.com/AmazonS3/latest/userguide/WebsiteHost...](https://docs.aws.amazon.com/AmazonS3/latest/userguide/WebsiteHosting.html) |
+| Friday | Compared EC2 and S3 use cases for a web project; documented how Fabric Advisor could use S3 for the front end. | 23/10/2026 | 23/10/2026 | [docs.aws.amazon.com/whitepapers](https://docs.aws.amazon.com/whitepapers/) |
 
 ## Week 2 Achievements
 

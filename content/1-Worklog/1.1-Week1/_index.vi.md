@@ -14,7 +14,7 @@ Làm quen với môi trường thực tập FCJ và xây dựng nền tảng v�
 
 | Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
 |---|---|---|---|---|
-| Thứ Sáu, 16/10/2026 | Hoàn thành onboarding tại FCJ (quy trình làm việc của nhóm, quy định thực tập và yêu cầu báo cáo), xem tổng quan dự án Fabric Advisor và học các kiến thức nền tảng về cloud/AWS (IaaS/PaaS/SaaS, mô hình trách nhiệm chia sẻ, hạ tầng toàn cầu AWS, Management Console và IAM cơ bản). | 16/10/2026 | 16/10/2026 | FCJ onboarding materials, Fabric Advisor proposal; https://aws.amazon.com/what-is-cloud-computing/; https://docs.aws.amazon.com/iam/ |
+| Thứ Sáu| Hoàn thành onboarding tại FCJ (quy trình làm việc của nhóm, quy định thực tập và yêu cầu báo cáo), xem tổng quan dự án Fabric Advisor và học các kiến thức nền tảng về cloud/AWS (IaaS/PaaS/SaaS, mô hình trách nhiệm chia sẻ, hạ tầng toàn cầu AWS, Management Console và IAM cơ bản). | 16/10/2026 | 16/10/2026 | FCJ onboarding materials, Fabric Advisor proposal; https://aws.amazon.com/what-is-cloud-computing/; https://docs.aws.amazon.com/iam/ |
 
 ## Kết quả đạt được trong tuần 1
 

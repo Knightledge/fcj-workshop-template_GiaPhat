@@ -14,11 +14,11 @@ Phát triển và tinh chỉnh giao diện front-end cho Fabric Advisor.
 
 | Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
 |---|---|---|---|---|
-| Thứ Hai, 30/11/2026 | Lên kế hoạch cải thiện UI cho form tìm kiếm và hiển thị kết quả dựa trên ghi chú Tuần 6. | 30/11/2026 | 30/11/2026 | [developer.mozilla.org](https://developer.mozilla.org/) |
-| Thứ Ba, 01/12/2026 | Cập nhật cấu trúc HTML (index.html) để trình bày input tìm kiếm và kết quả gợi ý rõ ràng hơn. | 01/12/2026 | 01/12/2026 | Fabric Advisor repository |
-| Thứ Tư, 02/12/2026 | Chỉnh sửa styles (styles.css) cho bố cục, khả năng đọc và responsive cơ bản. | 02/12/2026 | 02/12/2026 | Browser DevTools |
-| Thứ Năm, 03/12/2026 | Cải thiện hành vi phía client trong app.js (xử lý input, trạng thái loading/lỗi, hiển thị kết quả). | 03/12/2026 | 03/12/2026 | [nodejs.org/docs/latest/api](https://nodejs.org/docs/latest/api/) |
-| Thứ Sáu, 04/12/2026 | Kiểm thử UI đã cập nhật trên local với Node.js server và sửa các lỗi hiển thị. | 04/12/2026 | 04/12/2026 | Team notes |
+| Thứ Hai | Lên kế hoạch cải thiện UI cho form tìm kiếm và hiển thị kết quả dựa trên ghi chú Tuần 6. | 30/11/2026 | 30/11/2026 | [developer.mozilla.org](https://developer.mozilla.org/) |
+| Thứ Ba | Cập nhật cấu trúc HTML (index.html) để trình bày input tìm kiếm và kết quả gợi ý rõ ràng hơn. | 01/12/2026 | 01/12/2026 | Fabric Advisor repository |
+| Thứ Tư | Chỉnh sửa styles (styles.css) cho bố cục, khả năng đọc và responsive cơ bản. | 02/12/2026 | 02/12/2026 | Browser DevTools |
+| Thứ Năm | Cải thiện hành vi phía client trong app.js (xử lý input, trạng thái loading/lỗi, hiển thị kết quả). | 03/12/2026 | 03/12/2026 | [nodejs.org/docs/latest/api](https://nodejs.org/docs/latest/api/) |
+| Thứ Sáu | Kiểm thử UI đã cập nhật trên local với Node.js server và sửa các lỗi hiển thị. | 04/12/2026 | 04/12/2026 | Team notes |
 
 ## Kết quả đạt được trong tuần 8
 

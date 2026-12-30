@@ -14,11 +14,11 @@ Nghiên cứu luồng xử lý backend và hiểu sâu hơn về module trích x
 
 | Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
 |---|---|---|---|---|
-| Thứ Hai, 23/11/2026 | Tìm hiểu entry point Java CLI (FabricExtractorCli) và 3 giai đoạn xử lý (trích xuất ý định, xếp hạng, phân tích). | 23/11/2026 | 23/11/2026 | Fabric Advisor repository (README) |
-| Thứ Ba, 24/11/2026 | Rà soát cách backend kết nối với cấu hình local Llama (llama-server) / DeepSeek API. | 24/11/2026 | 24/11/2026 | [docs.oracle.com/en/java](https://docs.oracle.com/en/java/) |
-| Thứ Tư, 25/11/2026 | Xem xét định dạng prompt/input dùng cho trích xuất ý định và các trường JSON đầu ra có cấu trúc. | 25/11/2026 | 25/11/2026 | [github.com/ggerganov/llama.cpp](https://github.com/ggerganov/llama.cpp) |
-| Thứ Năm, 26/11/2026 | Kiểm thử backend/CLI với các yêu cầu vải tiếng Việt mẫu và quan sát kết quả đầu ra. | 26/11/2026 | 26/11/2026 | [www.sqlite.org/docs.html](https://www.sqlite.org/docs.html) |
-| Thứ Sáu, 27/11/2026 | Ghi chép các vấn đề và trường hợp biên (ví dụ: input mơ hồ, thiếu trường dữ liệu) để cải thiện sau. | 27/11/2026 | 27/11/2026 | Team notes |
+| Thứ Hai | Tìm hiểu entry point Java CLI (FabricExtractorCli) và 3 giai đoạn xử lý (trích xuất ý định, xếp hạng, phân tích). | 23/11/2026 | 23/11/2026 | Fabric Advisor repository (README) |
+| Thứ Ba | Rà soát cách backend kết nối với cấu hình local Llama (llama-server) / DeepSeek API. | 24/11/2026 | 24/11/2026 | [docs.oracle.com/en/java](https://docs.oracle.com/en/java/) |
+| Thứ Tư | Xem xét định dạng prompt/input dùng cho trích xuất ý định và các trường JSON đầu ra có cấu trúc. | 25/11/2026 | 25/11/2026 | [github.com/ggerganov/llama.cpp](https://github.com/ggerganov/llama.cpp) |
+| Thứ Năm | Kiểm thử backend/CLI với các yêu cầu vải tiếng Việt mẫu và quan sát kết quả đầu ra. | 26/11/2026 | 26/11/2026 | [www.sqlite.org/docs.html](https://www.sqlite.org/docs.html) |
+| Thứ Sáu | Ghi chép các vấn đề và trường hợp biên (ví dụ: input mơ hồ, thiếu trường dữ liệu) để cải thiện sau. | 27/11/2026 | 27/11/2026 | Team notes |
 
 ## Kết quả đạt được trong tuần 7
 
